@@ -1,0 +1,907 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Viajes y Sueños por el Mundo - La mejor Agencia de Turismo en Medellín. Descubre paquetes, vuelos y Viajes Medellín hacia destinos globales."
+    />
+    <meta
+      name="keywords"
+      content="Viajes Medellín, Agencia de Turismo en Medellín, Viajes y Sueños, Turismo, Vuelos, Paquetes Turísticos, Destinos"
+    />
+    <title>Viajes Medellín | Agencia de Turismo | Viajes y Sueños</title>
+    <link rel="stylesheet" href="/style.css" />
+  </head>
+  <body>
+    <!-- Fixed Ambient Background -->
+    <div class="ambient-bg"></div>
+
+    <!-- Parallax Scroll Viewport -->
+    <div class="parallax-viewport">
+      <div class="parallax-scene">
+        <!-- Parallax Floating Orbs (Deep CSS 3D Space) -->
+        <div
+          class="parallax-orb depth-far"
+          style="
+            top: 10%;
+            left: 5%;
+            width: 600px;
+            height: 600px;
+            background: #0077ff;
+          "
+        ></div>
+        <div
+          class="parallax-orb depth-mid"
+          style="
+            top: 40%;
+            right: -5%;
+            width: 500px;
+            height: 500px;
+            background: #00d2ff;
+          "
+        ></div>
+        <div
+          class="parallax-orb depth-close"
+          style="
+            top: 75%;
+            left: 15%;
+            width: 700px;
+            height: 700px;
+            background: #3a7bd5;
+          "
+        ></div>
+
+        <!-- Floating Parallax 3D Objects -->
+        <div
+          class="parallax-shape shape-suitcase"
+          style="top: 15%; left: 10%; transform: translateZ(-300px) scale(1.3)"
+        >
+          <div class="suitcase-3d">
+            <div class="face front">
+              <div class="strap"></div>
+              <div class="strap" style="left: auto; right: 20px"></div>
+            </div>
+            <div class="face back"></div>
+            <div class="face right"></div>
+            <div class="face left"></div>
+            <div class="face top"></div>
+            <div class="face bottom"></div>
+            <div class="handle"></div>
+          </div>
+        </div>
+        <div
+          class="parallax-shape shape-passport"
+          style="top: 30%; right: 10%; transform: translateZ(-600px) scale(1.6)"
+        >
+          <div class="passport-3d">
+            <div class="face front">
+              <div class="emblem"></div>
+              <div class="pass-text">PASSPORT</div>
+            </div>
+            <div class="face back"></div>
+            <div class="face right"></div>
+            <div class="face left"></div>
+            <div class="face top"></div>
+            <div class="face bottom"></div>
+          </div>
+        </div>
+        <div
+          class="parallax-shape shape-ticket"
+          style="top: 65%; left: 8%; transform: translateZ(-200px) scale(1.2)"
+        >
+          <div class="ticket-3d">
+            <div class="face front">
+              <div class="airplane-icon">✈️</div>
+              <div class="barcode"></div>
+              <div class="stub"></div>
+            </div>
+            <div class="face back"></div>
+            <div class="face right"></div>
+            <div class="face left"></div>
+            <div class="face top"></div>
+            <div class="face bottom"></div>
+          </div>
+        </div>
+        <div
+          class="parallax-shape shape-globe"
+          style="top: 85%; right: 12%; transform: translateZ(-400px) scale(1.4)"
+        >
+          <div class="globe-3d">
+            <div class="ring ring-1"></div>
+            <div class="ring ring-2"></div>
+            <div class="ring ring-3"></div>
+            <div class="ring ring-4"></div>
+            <div class="ring ring-eq"></div>
+          </div>
+        </div>
+
+        <!-- Foreground Content Layer -->
+        <div class="content-layer">
+          <!-- Glassmorphism Navigation -->
+          <nav class="glass-nav">
+            <a href="#" class="logo"> <span>V</span> Viajes y Sueños </a>
+            <div class="nav-links">
+              <a href="#inicio">Inicio</a>
+              <a href="#destinos">Destinos</a>
+              <a href="#nosotros">Agencia</a>
+              <a href="#contacto">Contacto</a>
+            </div>
+          </nav>
+
+          <!-- Hero Section -->
+          <section id="inicio" class="hero" style="z-index: 2">
+            <!-- Airplane Parallax Background -->
+            <div
+              id="hero-plane"
+              style="
+                position: absolute;
+                top: 50%;
+                left: 50%;
+                width: 120vw;
+                height: 120vh;
+                background-image: url(&quot;https://images.unsplash.com/photo-1436491865332-7a61a109cc05?auto=format&fit=crop&w=2000&q=80&quot;);
+                background-size: cover;
+                background-position: center;
+                transform: translate(-50%, -50%) scaleX(-1) rotate(15deg);
+                z-index: -1;
+                pointer-events: none;
+                mask-image: radial-gradient(
+                  ellipse at center,
+                  rgba(0, 0, 0, 0.8) 10%,
+                  rgba(0, 0, 0, 0) 60%
+                );
+                -webkit-mask-image: radial-gradient(
+                  ellipse at center,
+                  rgba(0, 0, 0, 0.8) 10%,
+                  rgba(0, 0, 0, 0) 60%
+                );
+                opacity: 0.7;
+                mix-blend-mode: screen;
+              "
+            ></div>
+            <div
+              style="
+                margin-bottom: 24px;
+                animation: floatOrb 6s ease-in-out infinite alternate;
+              "
+            >
+              <span
+                style="
+                  padding: 8px 20px;
+                  background: rgba(255, 255, 255, 0.1);
+                  border: 1px solid rgba(255, 255, 255, 0.2);
+                  border-radius: 50px;
+                  font-size: 0.75rem;
+                  font-weight: 700;
+                  color: var(--cyan-400);
+                  text-transform: uppercase;
+                  letter-spacing: 0.2em;
+                  backdrop-filter: blur(10px);
+                  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.3);
+                "
+              >
+                ✈️ +50 Destinos Globales
+              </span>
+            </div>
+            <h1 class="bold-3d animated-gradient-text">SUEÑA EN GRANDE</h1>
+            <p>
+              Somos tu <strong>Agencia de Turismo en Medellín</strong>. Creamos
+              experiencias inmersivas que transforman tus viajes en legados.
+            </p>
+            <a href="#destinos" class="btn-3d">Reserva Ahora</a>
+          </section>
+
+          <!-- Destinations Section -->
+          <section id="destinos">
+            <h2
+              class="section-title animated-gradient-text bold-3d"
+              style="display: none"
+            >
+              Destinos de Ensueño
+            </h2>
+            <div class="destinations-grid">
+              <div
+                class="destination-card"
+                style="
+                  background-image: url(&quot;https://images.unsplash.com/photo-1517053531422-90209abdd1b5?auto=format&fit=crop&w=600&q=80&quot;);
+                "
+              >
+                <p>Antioquia</p>
+                <h3>Guatapé<br />Premium</h3>
+              </div>
+
+              <div
+                class="destination-card"
+                style="
+                  background-image: url(&quot;https://images.unsplash.com/photo-1519046904884-53103b34b206?auto=format&fit=crop&w=600&q=80&quot;);
+                "
+              >
+                <p>Cruceros 2024</p>
+                <h3>CARIBE<br />LEGACY</h3>
+              </div>
+
+              <div
+                class="destination-card"
+                style="
+                  background-image: url(&quot;https://images.unsplash.com/photo-1499856871958-5b9627545d1a?auto=format&fit=crop&w=600&q=80&quot;);
+                "
+              >
+                <p>Europa</p>
+                <h3>Atenas<br />Histórica</h3>
+              </div>
+            </div>
+          </section>
+
+          <!-- World Map Interactive Section -->
+          <section id="mapa" style="margin-top: 15vh; margin-bottom: 5vh">
+            <div style="text-align: center; margin-bottom: 40px">
+              <span
+                style="
+                  display: inline-block;
+                  padding: 6px 16px;
+                  background: rgba(59, 130, 246, 0.1);
+                  border: 1px solid rgba(96, 165, 250, 0.3);
+                  border-radius: 9999px;
+                  color: var(--cyan-400);
+                  font-size: 0.625rem;
+                  font-weight: 900;
+                  text-transform: uppercase;
+                  letter-spacing: 0.3em;
+                  margin-bottom: 16px;
+                  backdrop-filter: blur(4px);
+                "
+              >
+                Explorador Global
+              </span>
+              <h2
+                class="animated-gradient-text"
+                style="
+                  font-size: clamp(2rem, 5vw, 3.5rem);
+                  font-weight: 900;
+                  font-style: italic;
+                  letter-spacing: -0.05em;
+                  margin-bottom: 16px;
+                "
+              >
+                Destinos 3D
+              </h2>
+              <p
+                style="
+                  color: var(--text-muted);
+                  font-size: 1.125rem;
+                  font-weight: 500;
+                "
+              >
+                Selecciona un punto en el mapa para descubrir nuestros paquetes.
+              </p>
+            </div>
+
+            <input
+              type="radio"
+              name="map-dest"
+              id="dest-close"
+              class="map-radio"
+              checked
+            />
+            <input type="radio" name="map-dest" id="dest-1" class="map-radio" />
+            <input type="radio" name="map-dest" id="dest-2" class="map-radio" />
+            <input type="radio" name="map-dest" id="dest-3" class="map-radio" />
+
+            <div
+              class="map-wrapper glass-panel"
+              style="
+                padding: 0;
+                perspective: 1200px;
+                display: flex;
+                justify-content: center;
+                align-items: center;
+                overflow: hidden;
+                height: 600px;
+              "
+            >
+              <div class="globe-scene">
+                <div class="globe-sphere">
+                  <!-- Meridians -->
+                  <div class="globe-ring ring-m1"></div>
+                  <div class="globe-ring ring-m2"></div>
+                  <div class="globe-ring ring-m3"></div>
+                  <div class="globe-ring ring-m4"></div>
+                  <div class="globe-ring ring-m5"></div>
+                  <div class="globe-ring ring-m6"></div>
+
+                  <!-- Parallels -->
+                  <div class="globe-ring ring-p-eq"></div>
+                  <div class="globe-ring ring-p1"></div>
+                  <div class="globe-ring ring-p2"></div>
+                  <div class="globe-ring ring-p3"></div>
+                  <div class="globe-ring ring-p4"></div>
+
+                  <!-- Floating Map Continents inside sphere -->
+                  <div class="globe-continents"></div>
+
+                  <!-- Dots -->
+                  <div
+                    class="map-dot-wrapper"
+                    style="
+                      transform: rotateY(30deg) rotateX(25deg) translateZ(200px);
+                    "
+                  >
+                    <label for="dest-2" class="map-dot"></label>
+                    <div class="map-dot-label">Europa</div>
+                  </div>
+
+                  <div
+                    class="map-dot-wrapper"
+                    style="
+                      transform: rotateY(-50deg) rotateX(15deg)
+                        translateZ(200px);
+                    "
+                  >
+                    <label for="dest-1" class="map-dot"></label>
+                    <div class="map-dot-label">El Caribe</div>
+                  </div>
+
+                  <div
+                    class="map-dot-wrapper"
+                    style="
+                      transform: rotateY(-70deg) rotateX(-10deg)
+                        translateZ(200px);
+                    "
+                  >
+                    <label for="dest-3" class="map-dot"></label>
+                    <div class="map-dot-label">Colombia</div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Panels -->
+              <div class="map-info-panel panel-1">
+                <label for="dest-close" class="close-panel">&times;</label>
+                <h3
+                  style="
+                    font-size: 1.5rem;
+                    font-weight: 900;
+                    color: var(--text-main);
+                    margin-bottom: 4px;
+                    line-height: 1.1;
+                    font-style: italic;
+                    letter-spacing: -0.05em;
+                  "
+                >
+                  CARIBE<br />PREMIUM
+                </h3>
+                <div
+                  style="
+                    width: 24px;
+                    height: 2px;
+                    background: var(--cyan-400);
+                    margin: 8px 0 16px 0;
+                  "
+                ></div>
+                <p
+                  style="
+                    color: var(--cyan-400);
+                    font-size: 0.75rem;
+                    text-transform: uppercase;
+                    letter-spacing: 0.1em;
+                    margin-bottom: 8px;
+                    font-weight: 700;
+                  "
+                >
+                  Todo Incluido
+                </p>
+                <p
+                  style="
+                    color: var(--text-muted);
+                    font-size: 0.875rem;
+                    line-height: 1.5;
+                    margin-bottom: 24px;
+                  "
+                >
+                  Disfruta de playas de arena blanca y aguas cristalinas.
+                  Paquetes desde Medellín con resorts 5 estrellas.
+                </p>
+                <a
+                  href="#"
+                  class="btn-3d"
+                  style="
+                    display: block;
+                    text-align: center;
+                    width: 100%;
+                    box-sizing: border-box;
+                  "
+                  >Ver Paquetes</a
+                >
+              </div>
+
+              <div class="map-info-panel panel-2">
+                <label for="dest-close" class="close-panel">&times;</label>
+                <h3
+                  style="
+                    font-size: 1.5rem;
+                    font-weight: 900;
+                    color: var(--text-main);
+                    margin-bottom: 4px;
+                    line-height: 1.1;
+                    font-style: italic;
+                    letter-spacing: -0.05em;
+                  "
+                >
+                  EUROTRIP<br />2026
+                </h3>
+                <div
+                  style="
+                    width: 24px;
+                    height: 2px;
+                    background: var(--indigo-400);
+                    margin: 8px 0 16px 0;
+                  "
+                ></div>
+                <p
+                  style="
+                    color: var(--indigo-400);
+                    font-size: 0.75rem;
+                    text-transform: uppercase;
+                    letter-spacing: 0.1em;
+                    margin-bottom: 8px;
+                    font-weight: 700;
+                  "
+                >
+                  Múltiples Destinos
+                </p>
+                <p
+                  style="
+                    color: var(--text-muted);
+                    font-size: 0.875rem;
+                    line-height: 1.5;
+                    margin-bottom: 24px;
+                  "
+                >
+                  Recorre Madrid, París, Roma y más. Vive la historia y cultura
+                  del viejo continente con guías expertos.
+                </p>
+                <a
+                  href="#"
+                  class="btn-3d"
+                  style="
+                    display: block;
+                    text-align: center;
+                    width: 100%;
+                    box-sizing: border-box;
+                    background: var(--indigo-600);
+                    color: white;
+                  "
+                  >Ver Paquetes</a
+                >
+              </div>
+
+              <div class="map-info-panel panel-3">
+                <label for="dest-close" class="close-panel">&times;</label>
+                <h3
+                  style="
+                    font-size: 1.5rem;
+                    font-weight: 900;
+                    color: var(--text-main);
+                    margin-bottom: 4px;
+                    line-height: 1.1;
+                    font-style: italic;
+                    letter-spacing: -0.05em;
+                  "
+                >
+                  MAGIA<br />LOCAL
+                </h3>
+                <div
+                  style="
+                    width: 24px;
+                    height: 2px;
+                    background: var(--blue-500);
+                    margin: 8px 0 16px 0;
+                  "
+                ></div>
+                <p
+                  style="
+                    color: var(--blue-500);
+                    font-size: 0.75rem;
+                    text-transform: uppercase;
+                    letter-spacing: 0.1em;
+                    margin-bottom: 8px;
+                    font-weight: 700;
+                  "
+                >
+                  Aventura Colombia
+                </p>
+                <p
+                  style="
+                    color: var(--text-muted);
+                    font-size: 0.875rem;
+                    line-height: 1.5;
+                    margin-bottom: 24px;
+                  "
+                >
+                  De Guatapé a la Sierra Nevada. Explora los rincones más
+                  hermosos de nuestro país con salidas semanales.
+                </p>
+                <a
+                  href="#"
+                  class="btn-3d"
+                  style="
+                    display: block;
+                    text-align: center;
+                    width: 100%;
+                    box-sizing: border-box;
+                    background: var(--blue-600);
+                    color: white;
+                  "
+                  >Ver Paquetes</a
+                >
+              </div>
+            </div>
+          </section>
+
+          <!-- About Us Section -->
+          <section id="nosotros" class="about-section glass-panel">
+            <div class="about-text">
+              <h2 class="animated-gradient-text bold-3d">Viajes Medellín</h2>
+              <p>
+                En <strong>Viajes y Sueños por el Mundo</strong>, trascendemos
+                el concepto tradicional de una
+                <strong>Agencia de Turismo en Medellín</strong>. Nos
+                especializamos en crear recuerdos que perduran toda la vida.
+              </p>
+              <p>
+                Asesoría personalizada, tarifas competitivas y un portafolio
+                global a tu disposición. Tú eliges el destino, nosotros ponemos
+                la magia.
+              </p>
+              <a href="#contacto" class="btn-3d" style="margin-top: 20px"
+                >Contactar Asesor</a
+              >
+            </div>
+            <div class="about-visual">
+              <div class="visual-element"></div>
+            </div>
+          </section>
+
+          <!-- Testimonials Section -->
+          <section
+            id="testimonios"
+            style="margin-top: 15vh; margin-bottom: 5vh"
+          >
+            <div style="text-align: center; margin-bottom: 50px">
+              <span
+                style="
+                  display: inline-block;
+                  padding: 6px 16px;
+                  background: rgba(129, 140, 248, 0.1);
+                  border: 1px solid rgba(129, 140, 248, 0.3);
+                  border-radius: 9999px;
+                  color: var(--indigo-400);
+                  font-size: 0.625rem;
+                  font-weight: 900;
+                  text-transform: uppercase;
+                  letter-spacing: 0.3em;
+                  margin-bottom: 16px;
+                  backdrop-filter: blur(4px);
+                "
+              >
+                Experiencias Reales
+              </span>
+              <h2
+                class="animated-gradient-text"
+                style="
+                  font-size: clamp(2rem, 5vw, 3.5rem);
+                  font-weight: 900;
+                  font-style: italic;
+                  letter-spacing: -0.05em;
+                  margin-bottom: 16px;
+                "
+              >
+                Voces Viajeras
+              </h2>
+              <p
+                style="
+                  color: var(--text-muted);
+                  font-size: 1.125rem;
+                  font-weight: 500;
+                "
+              >
+                Lo que dicen nuestros clientes sobre sus viajes por el mundo.
+              </p>
+            </div>
+
+            <div class="testimonials-marquee-container">
+              <div class="testimonials-marquee-track">
+                <!-- Group 1 -->
+                <div class="testimonial-card glass-panel">
+                  <div class="quote-icon">"</div>
+                  <p class="testimonial-text">
+                    El viaje a Europa superó todas mis expectativas. La
+                    organización, los hoteles y los guías fueron impecables.
+                    Gracias Viajes y Sueños por hacer esto posible.
+                  </p>
+                  <div class="testimonial-author">
+                    <div
+                      class="author-avatar"
+                      style="
+                        background: linear-gradient(
+                          to top right,
+                          var(--indigo-600),
+                          var(--blue-400)
+                        );
+                      "
+                    ></div>
+                    <div>
+                      <h4
+                        style="
+                          font-weight: 900;
+                          color: var(--text-main);
+                          font-size: 0.875rem;
+                        "
+                      >
+                        María Fernanda Gómez
+                      </h4>
+                      <p
+                        style="
+                          color: var(--indigo-400);
+                          font-size: 0.75rem;
+                          text-transform: uppercase;
+                          letter-spacing: 0.1em;
+                          font-weight: 700;
+                        "
+                      >
+                        Eurotrip 2025
+                      </p>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="testimonial-card glass-panel center-card">
+                  <div class="quote-icon" style="color: var(--cyan-400)">"</div>
+                  <p class="testimonial-text">
+                    Nuestra luna de miel en el Caribe fue un sueño. La agencia
+                    se encargó de cada detalle, no tuvimos que preocuparnos por
+                    nada. 100% recomendados en Medellín.
+                  </p>
+                  <div class="testimonial-author">
+                    <div
+                      class="author-avatar"
+                      style="
+                        background: linear-gradient(
+                          to top right,
+                          var(--cyan-400),
+                          var(--blue-500)
+                        );
+                      "
+                    ></div>
+                    <div>
+                      <h4
+                        style="
+                          font-weight: 900;
+                          color: var(--text-main);
+                          font-size: 0.875rem;
+                        "
+                      >
+                        Carlos y Andrea
+                      </h4>
+                      <p
+                        style="
+                          color: var(--cyan-400);
+                          font-size: 0.75rem;
+                          text-transform: uppercase;
+                          letter-spacing: 0.1em;
+                          font-weight: 700;
+                        "
+                      >
+                        Punta Cana VIP
+                      </p>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="testimonial-card glass-panel">
+                  <div class="quote-icon">"</div>
+                  <p class="testimonial-text">
+                    Llevamos años viajando con ellos y siempre encuentran los
+                    mejores paquetes y destinos. El servicio al cliente es
+                    excepcional y muy cercano.
+                  </p>
+                  <div class="testimonial-author">
+                    <div
+                      class="author-avatar"
+                      style="
+                        background: linear-gradient(
+                          to top right,
+                          var(--blue-600),
+                          var(--cyan-300)
+                        );
+                      "
+                    ></div>
+                    <div>
+                      <h4
+                        style="
+                          font-weight: 900;
+                          color: var(--text-main);
+                          font-size: 0.875rem;
+                        "
+                      >
+                        Familia Restrepo
+                      </h4>
+                      <p
+                        style="
+                          color: var(--blue-400);
+                          font-size: 0.75rem;
+                          text-transform: uppercase;
+                          letter-spacing: 0.1em;
+                          font-weight: 700;
+                        "
+                      >
+                        Aventura Colombia
+                      </p>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- Group 2 (Duplicate for infinite scroll) -->
+                <div class="testimonial-card glass-panel">
+                  <div class="quote-icon">"</div>
+                  <p class="testimonial-text">
+                    El viaje a Europa superó todas mis expectativas. La
+                    organización, los hoteles y los guías fueron impecables.
+                    Gracias Viajes y Sueños por hacer esto posible.
+                  </p>
+                  <div class="testimonial-author">
+                    <div
+                      class="author-avatar"
+                      style="
+                        background: linear-gradient(
+                          to top right,
+                          var(--indigo-600),
+                          var(--blue-400)
+                        );
+                      "
+                    ></div>
+                    <div>
+                      <h4
+                        style="
+                          font-weight: 900;
+                          color: var(--text-main);
+                          font-size: 0.875rem;
+                        "
+                      >
+                        María Fernanda Gómez
+                      </h4>
+                      <p
+                        style="
+                          color: var(--indigo-400);
+                          font-size: 0.75rem;
+                          text-transform: uppercase;
+                          letter-spacing: 0.1em;
+                          font-weight: 700;
+                        "
+                      >
+                        Eurotrip 2025
+                      </p>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="testimonial-card glass-panel center-card">
+                  <div class="quote-icon" style="color: var(--cyan-400)">"</div>
+                  <p class="testimonial-text">
+                    Nuestra luna de miel en el Caribe fue un sueño. La agencia
+                    se encargó de cada detalle, no tuvimos que preocuparnos por
+                    nada. 100% recomendados en Medellín.
+                  </p>
+                  <div class="testimonial-author">
+                    <div
+                      class="author-avatar"
+                      style="
+                        background: linear-gradient(
+                          to top right,
+                          var(--cyan-400),
+                          var(--blue-500)
+                        );
+                      "
+                    ></div>
+                    <div>
+                      <h4
+                        style="
+                          font-weight: 900;
+                          color: var(--text-main);
+                          font-size: 0.875rem;
+                        "
+                      >
+                        Carlos y Andrea
+                      </h4>
+                      <p
+                        style="
+                          color: var(--cyan-400);
+                          font-size: 0.75rem;
+                          text-transform: uppercase;
+                          letter-spacing: 0.1em;
+                          font-weight: 700;
+                        "
+                      >
+                        Punta Cana VIP
+                      </p>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="testimonial-card glass-panel">
+                  <div class="quote-icon">"</div>
+                  <p class="testimonial-text">
+                    Llevamos años viajando con ellos y siempre encuentran los
+                    mejores paquetes y destinos. El servicio al cliente es
+                    excepcional y muy cercano.
+                  </p>
+                  <div class="testimonial-author">
+                    <div
+                      class="author-avatar"
+                      style="
+                        background: linear-gradient(
+                          to top right,
+                          var(--blue-600),
+                          var(--cyan-300)
+                        );
+                      "
+                    ></div>
+                    <div>
+                      <h4
+                        style="
+                          font-weight: 900;
+                          color: var(--text-main);
+                          font-size: 0.875rem;
+                        "
+                      >
+                        Familia Restrepo
+                      </h4>
+                      <p
+                        style="
+                          color: var(--blue-400);
+                          font-size: 0.75rem;
+                          text-transform: uppercase;
+                          letter-spacing: 0.1em;
+                          font-weight: 700;
+                        "
+                      >
+                        Aventura Colombia
+                      </p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </section>
+
+          <!-- Footer -->
+          <footer id="contacto">
+            <h2>Comienza tu Aventura</h2>
+            <p>
+              © 2026 Viajes y Sueños Medellín. Todos los derechos reservados.
+            </p>
+          </footer>
+        </div>
+        <!-- /content-layer -->
+      </div>
+      <!-- /parallax-scene -->
+    </div>
+    <!-- /parallax-viewport -->
+    <script>
+      const plane = document.getElementById("hero-plane");
+      const viewport = document.querySelector(".parallax-viewport");
+      if (plane && viewport) {
+        viewport.addEventListener("scroll", () => {
+          const scrollY = viewport.scrollTop;
+          // Scale up and move out of the screen (left and up) as we scroll down
+          const scale = 1 + scrollY * 0.005;
+          const moveX = -50 - scrollY * 0.1; // starting from -50%
+          const moveY = -50 - scrollY * 0.1; // starting from -50%
+          plane.style.transform = `translate(${moveX}%, ${moveY}%) scaleX(${-scale}) scaleY(${scale}) rotate(15deg)`;
+        });
+      }
+    </script>
+  </body>
+</html>

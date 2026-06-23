@@ -1,0 +1,6 @@
+{
+  "name": "Viajes y Sueños Medellín",
+  "description": "Agencia de Turismo en Medellín con experiencias de viaje modernas. Especialistas en Viajes Medellín y destinos globales con efectos parallax.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
